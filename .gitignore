@@ -43,8 +43,8 @@ Thumbs.db
 
 # Data analysis outputs (optional)
 # *.png
-# *.jpg
-# *.jpeg
+*.jpg
+*.jpeg
 
 # Environment variables
 .env
