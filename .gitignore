@@ -1,7 +1,15 @@
 # Dataset files (private data - DO NOT UPLOAD)
 Fitness-AQA_dataset_release/
-poses/
-processed/
+
+# Large processed data files (configure based on your needs)
+# Uncomment the lines below to exclude poses and processed data from Git
+# poses/
+# processed/
+
+# Note: To include poses/processed data in your repository:
+# 1. Comment out the poses/ and processed/ lines above
+# 2. Check repository size limits for your Git hosting service
+# 3. Consider using Git LFS for large files if needed
 
 # Virtual environments
 .venv/
