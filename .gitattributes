@@ -1,0 +1,2 @@
+processed/** filter=lfs diff=lfs merge=lfs -text
+poses/** filter=lfs diff=lfs merge=lfs -text
